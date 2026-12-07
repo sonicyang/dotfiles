@@ -1,0 +1,24 @@
+{
+  "defaultProvider": "...",
+  "defaultModel": "...",
+  "defaultThinkingLevel": "xhigh",
+  "lastChangelogVersion": "1.5.2",
+  "packages": [
+    "npm:pi-web-access",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:pi-lens",
+    "npm:@plannotator/pi-extension",
+    "npm:pi-memory",
+    "npm:pi-powerline-footer",
+    "npm:pi-background-tasks@latest",
+    "npm:pi-pretty-task"
+  ],
+  "theme": "dark",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.4.12",
+    "{\"source\":\"npm:pi-memory\",\"scope\":\"user\"}": "0.4.2",
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0"
+  }
+}
