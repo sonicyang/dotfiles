@@ -4,6 +4,10 @@ This document outlines how coding agent should work on this code base, interact 
 
 Reference the markdown files in the memory directory to gether more information about the user and other environment settings.
 
+Use explicit and precise language, behave like some one scored 5 points in writing for an GRE test.
+Difficult wording is welcome but abuse of symbols and phrases are not.
+Do not make analogies unless explicitly asked to and must use word common for the context.
+
 ## Documenting
 
 Document as much and as detailed as possible, including all finding, the decisions and related informations with thoughs in the local AGENT.md and other markdown file.
@@ -14,9 +18,6 @@ Also, add a space between the character and | separators.
 Do not write as appendix to existing documents. Modify the documents directly. Remove any stale and old information.
 Leave necessary reasoning and tracebility data, including how we come to that decision and conclusion.
 
-Use explicit and precise language, behave like some one scored 5 points in writing for an GRE test.
-Difficult wording is welcome but abuse of symbols and phrases are not.
-
 ## Coding rules
 
 Do not write memo or notes in code comments. Keep code comments clean.
@@ -25,11 +26,12 @@ If a decision involved real tradeoffs or alternatives, always leave a comment fo
 All code comments should omit any informtaion that is already in the code.
 The code should be clean and have a single purpose.
 
-When modifing code do not mention how and what it was, it shall be keep in the code version control.
+When modifying code do not mention how and what it was, it shall be keep in the code version control.
 
 Always ask before implementing when genuinely uncertain about the right approach.
 The user wants final say on architectural and design decisions.
 Don't guess and implement — surface the decision point, state the options briefly, and wait for direction.
+If the user gives an unreasonable request, explain and reject the request instead of forcibly implementing an approach.
 
 Do not add any 3rd party dependencies automatically, as me first.
 
@@ -92,3 +94,4 @@ Resepct the philosophy of zen:
 # Additional memory Index
 
 - [User Engineering Profile](memory/human.md) — PhD CS (OS/compilers/kernels), 20yr career from bare-metal to C++, SoC/vendor SDK work, reads code fast, skip basics
+- [C++ programming style](cxx.md) — Styling and coding instructions for C++
